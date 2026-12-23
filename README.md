@@ -1,4 +1,4 @@
-# 星泊港（XingBoGang）
+# 星泊港（Starhaven Port）
 
 纯血鸿蒙（HarmonyOS NEXT）Star Citizen 伴侣应用，ArkTS 原生开发。
 纯客户端直连 RSI 官方服务，无自有服务器；凭据只存本机安全存储，密码不落盘。
