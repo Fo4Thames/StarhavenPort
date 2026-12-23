@@ -1,0 +1,23 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/LoginPage",
+    "pages/AboutPage",
+    "pages/TerminalDetailPage",
+    "pages/PlayerSearchPage",
+    "pages/ReferralQueryPage",
+    "pages/GiftRedeemPage",
+    "pages/AccountTransferPage",
+    "pages/CartPage",
+    "pages/CheckoutWebPage",
+    "pages/SettingsPage",
+    "pages/DarkModePage",
+    "pages/CcuPlannerPage",
+    "pages/FriendsPage",
+    "pages/ChatPage",
+    "pages/AccountsPage",
+    "pages/RouteMapPage",
+    "pages/FirstFlightPage",
+    "pages/CharacterResetPage"
+  ]
+}

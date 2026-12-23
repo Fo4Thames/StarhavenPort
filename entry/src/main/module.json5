@@ -1,0 +1,79 @@
+{
+  "module": {
+    "abilities": [
+      {
+        "description": "$string:EntryAbility_desc",
+        "exported": true,
+        "icon": "$media:layered_image",
+        "label": "$string:EntryAbility_label",
+        "name": "EntryAbility",
+        "skills": [
+          {
+            "actions": [
+              "action.system.home"
+            ],
+            "entities": [
+              "entity.system.home"
+            ]
+          }
+        ],
+        "srcEntry": "./ets/entryability/EntryAbility.ets",
+        "startWindowBackground": "$color:start_window_background",
+        "startWindowIcon": "$media:startIcon"
+      }
+    ],
+    "deliveryWithInstall": true,
+    "description": "$string:module_desc",
+    "deviceTypes": [
+      "phone",
+      "tablet"
+    ],
+    "extensionAbilities": [
+      {
+        "exported": true,
+        "metadata": [
+          {
+            "name": "ohos.extension.backup",
+            "resource": "$profile:backup_config"
+          }
+        ],
+        "name": "EntryBackupAbility",
+        "srcEntry": "./ets/entrybackupability/EntryBackupAbility.ets",
+        "type": "backup"
+      },
+      {
+        "exported": true,
+        "name": "XingBoGangFormAbility",
+        "srcEntry": "./ets/widget/FormExtensionAbility.ets",
+        "label": "$string:EntryAbility_label",
+        "description": "$string:module_desc",
+        "type": "form",
+        "metadata": [
+          {
+            "name": "ohos.extension.form",
+            "resource": "$profile:form_config"
+          }
+        ]
+      }
+    ],
+    "installationFree": false,
+    "mainElement": "EntryAbility",
+    "metadata": [
+      {
+        "name": "ohos.arkui.UIMaterial.state",
+        "value": "enable"
+      }
+    ],
+    "name": "entry",
+    "pages": "$profile:main_pages",
+    "requestPermissions": [
+      {
+        "name": "ohos.permission.INTERNET"
+      },
+      {
+        "name": "ohos.permission.ACCESS_BIOMETRIC"
+      }
+    ],
+    "type": "entry"
+  }
+}

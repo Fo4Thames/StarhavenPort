@@ -1,0 +1,10 @@
+# DevEco / hvigor 生成物与签名材料（勿提交个人签名）
+.hvigor/
+oh_modules/
+entry/build/
+build/
+local.properties
+*.p12
+*.cer
+*.p7b
+signing/

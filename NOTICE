@@ -1,0 +1,25 @@
+星泊港 (XingBoGang)
+Copyright (C) 2026 Fo4Thames
+
+本项目为纯血鸿蒙（HarmonyOS NEXT）Star Citizen 伴侣应用。
+
+出处与署名：
+- 协议层参考开源项目「星河避难所 RefugeNext」
+  (https://github.com/summerkirakira/RefugeNext)，
+  原作者 summerkirakira。
+- 经原作者于 2026-12-22 在 RefugeNext Issue #11 中确认：
+  可在 GNU AGPLv3 基础上自由使用其源码与汉化文件；
+  本应用以不同名称「星泊港」发布，避免与原版混淆。
+- 随包打包的 entry/src/main/resources/rawfile/item_names.json
+  为 RefugeNext 提供的汉化文件（9462 条），版权归原作者，
+  按 AGPLv3 随本项目分发。
+- 舰船图鉴数据来自 Star Citizen Wiki 公共 API
+  (https://api.star-citizen.wiki)，运行时在线获取，不随包分发。
+
+许可：
+本项目整体按 GNU Affero General Public License v3.0 (AGPLv3) 开源，
+全文见 LICENSE 文件。
+
+商标声明：
+Star Citizen®、Squadron 42® 为 Cloud Imperium Rights LLC 的商标。
+本应用为非官方粉丝作品，与 Cloud Imperium Games / RSI 无隶属关系。

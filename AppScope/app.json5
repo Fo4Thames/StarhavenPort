@@ -1,0 +1,11 @@
+{
+  "app": {
+    // 暂定包名，上架前可改（改后需同步改签名与 AppGallery 登记）
+    "bundleName": "com.fo4thames.xingbogang",
+    "vendor": "Fo4Thames",
+    "versionCode": 1000000,
+    "versionName": "0.1.0",
+    "icon": "$media:app_icon",
+    "label": "$string:app_name"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "forms": [
+    {
+      "name": "xingbogang_card",
+      "displayName": "星泊港",
+      "description": "机库价值、信用点与服务器状态",
+      "src": "./ets/widget/pages/WidgetCard.ets",
+      "uiSyntax": "arkts",
+      "isDefault": true,
+      "updateEnabled": true,
+      "scheduledUpdateTime": "10:30",
+      "defaultDimension": "2*2",
+      "supportDimensions": [
+        "2*2",
+        "2*4"
+      ],
+      "updateDuration": 30
+    }
+  ]
+}

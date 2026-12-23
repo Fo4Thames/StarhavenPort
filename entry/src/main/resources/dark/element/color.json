@@ -1,0 +1,112 @@
+{
+  "color": [
+    {
+      "name": "start_window_background",
+      "value": "#0E1319"
+    },
+    {
+      "name": "primary",
+      "value": "#5B9BD5"
+    },
+    {
+      "name": "primary_soft",
+      "value": "#222B36"
+    },
+    {
+      "name": "page_background",
+      "value": "#0E1319"
+    },
+    {
+      "name": "card_background",
+      "value": "#CC1A212B"
+    },
+    {
+      "name": "card_border",
+      "value": "#33FFFFFF"
+    },
+    {
+      "name": "tab_bar_background",
+      "value": "#A61A212B"
+    },
+    {
+      "name": "text_primary",
+      "value": "#EDEFF2"
+    },
+    {
+      "name": "text_secondary",
+      "value": "#9AA3AF"
+    },
+    {
+      "name": "divider",
+      "value": "#2A313B"
+    },
+    {
+      "name": "tab_bar_border",
+      "value": "#2EFFFFFF"
+    },
+    {
+      "name": "tab_highlight",
+      "value": "#29FFFFFF"
+    },
+    {
+      "name": "tab_highlight_border",
+      "value": "#40FFFFFF"
+    },
+    {
+      "name": "tab_icon_selected",
+      "value": "#2E7CF6"
+    },
+    {
+      "name": "tab_icon_unselected",
+      "value": "#9AA3AF"
+    },
+    {
+      "name": "tab_highlight_top",
+      "value": "#3DFFFFFF"
+    },
+    {
+      "name": "tab_highlight_bottom",
+      "value": "#14FFFFFF"
+    },
+    {
+      "name": "tab_highlight_inner_light",
+      "value": "#59FFFFFF"
+    },
+    {
+      "name": "tab_highlight_bottom_shade",
+      "value": "#33000000"
+    },
+    {
+      "name": "glass_tint_top",
+      "value": "#48283240"
+    },
+    {
+      "name": "glass_tint_mid",
+      "value": "#22161E2A"
+    },
+    {
+      "name": "glass_tint_bottom",
+      "value": "#50101721"
+    },
+    {
+      "name": "lens_top",
+      "value": "#48FFFFFF"
+    },
+    {
+      "name": "lens_mid",
+      "value": "#13DDEBFF"
+    },
+    {
+      "name": "lens_bottom",
+      "value": "#2C9DB9DB"
+    },
+    {
+      "name": "glass_card_top",
+      "value": "#1EFFFFFF"
+    },
+    {
+      "name": "glass_card_bottom",
+      "value": "#0A9DB9DB"
+    }
+  ]
+}
